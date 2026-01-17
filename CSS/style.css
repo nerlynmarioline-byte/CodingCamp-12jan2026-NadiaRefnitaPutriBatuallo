@@ -1,0 +1,105 @@
+/* ===== RESET ===== */
+body {
+  background-color: #eaeaea;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* ===== LINK ===== */
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== WEBSITE BOX ===== */
+table {
+  border-collapse: collapse;
+}
+
+/* ===== HEADER ===== */
+header-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ===== HERO ===== */
+.hero h2 {
+  margin-bottom: 5px;
+}
+
+/* ===== BANNER ===== */
+.banner h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.banner h3 {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ===== SKILLS ===== */
+.skills-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid #000;
+  margin: auto;
+  transition: transform 0.3s;
+}
+
+.skills-circle:hover {
+  transform: scale(1.1);
+}
+
+.skills-text {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ===== FORM ===== */
+form input,
+form textarea {
+  padding: 6px;
+  font-size: 14px;
+  border: 1px solid #aaa;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+form input[type="submit"] {
+  cursor: pointer;
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+}
+
+form input[type="submit"]:hover {
+  opacity: 0.8;
+}
+
+/* ===== PROFILE SUMMARY ===== */
+.profile-box {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  font-size: 12px;
+  color: #555;
+}
